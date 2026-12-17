@@ -27,7 +27,7 @@ clustered.dotplots<-function(xgroup, ygroup, freq, type = "circles",
         freq_subset <- subset(dfx, dfx$ygroup == y_unique[i]) 
 		
         for (j in 1:length(freq_subset$xgroup)){
-            #Determine the size of square matrix that can accomodate the frequency
+            #Determine the size of square matrix that can accommodate the frequency
             matrix_sz <- ceiling(sqrt(freq_subset$freq[j])) 
             #Initialize y matrix
             matrix_y <- matrix(rep(0, matrix_sz^2), nrow = matrix_sz) 

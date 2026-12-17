@@ -2,7 +2,7 @@ diamondplot<-function(x, bg=gray(0.6), col=rainbow,name="", ...) {
 
   if(!is.data.frame(x)) stop("Argument has to be a data frame")
 
-  ## read original graphical parms
+  ## read original graphical params
   opar<-par(no.readonly = TRUE)
 
   ## set background
@@ -71,7 +71,7 @@ diamondplot<-function(x, bg=gray(0.6), col=rainbow,name="", ...) {
 
   legend(-1.05,1.05,legend=dimnames(x)[[2]],lty=1:k,col=col(k),cex=0.8)
 
- ## ripristinate original graph parms
+ ## ripristinate original graph params
   par(opar)
 }
 

@@ -7,7 +7,7 @@
 }
 \arguments{
  \item{xl,yb,xr,yt}{The lower left and upper right coordinates of the
-  rectange of colors in user coordinates.}
+  rectangle of colors in user coordinates.}
  \item{legend}{The labels that will appear next to some or all of the colors.}
  \item{rect.col}{The colors that will fill the rectangle.}
  \item{cex}{Character expansion factor for the labels.}

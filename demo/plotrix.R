@@ -333,7 +333,7 @@ if(answer == "2") {
  cat("J. taylor.diagram - Display a Taylor diagram\n")
  cat("K. triax.plot - Triangle (three axis) plot\n")
  cat("L. twoord.plot - Plot with two ordinates\n")
- cat("M. vectorField - Diaplay magnitude/direction vectors\n")
+ cat("M. vectorField - Display magnitude/direction vectors\n")
  cat("N. violin_plot - Display a violin plot\n")
  cat("O. weighted.hist - Display a weighted histogram\n")
  cat("P. zoomInPlot - Display a plot with a magnified section\n")

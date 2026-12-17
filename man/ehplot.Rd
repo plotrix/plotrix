@@ -22,7 +22,7 @@
     Vector of group names which should have the same length as data.
 }
   \item{intervals}{
-    The data is splitted into a certain number of intervals. If data
+    The data is split into a certain number of intervals. If data
     points are in the same interval they are drawn side-by-side.
 }
   \item{offset}{

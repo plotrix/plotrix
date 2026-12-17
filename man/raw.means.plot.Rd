@@ -32,22 +32,22 @@ raw.means.plot2(data, col.id, col.offset, col.x, col.value,
  the values (\samp{col.value}).
 }
   \item{col.id}{
- a \samp{character} scalar, specifiying the name of the column specifying the
+ a \samp{character} scalar, specifying the name of the column specifying the
  id column. (only for \samp{raw.means.plot2})
 }
   \item{col.offset}{
  a \samp{character} or \samp{numeric} (only \samp{raw.means.plot}) scalar,
- specifiying either name or number of the column coding the different lines
+ specifying either name or number of the column coding the different lines
  (the offset or first factor).
 }
   \item{col.x}{
  a \samp{character} or \samp{numeric} (only \samp{raw.means.plot}) scalar,
- specifiying either name or number of the column coding the x-axis factor.
+ specifying either name or number of the column coding the x-axis factor.
  Default is 3.
 }
   \item{col.value}{
  a \samp{character} or \samp{numeric} (only \samp{raw.means.plot}) scalar,
- specifiying either name or number of the data column. Default is 4.
+ specifying either name or number of the data column. Default is 4.
 }
   \item{na.rm}{
 \samp{logical} indicating whether \samp{NA} values should be stripped before
@@ -142,13 +142,13 @@ raw.means.plot2(data, col.id, col.offset, col.x, col.value,
  \samp{x.labels}.
 }
   \item{x.labels}{
- \samp{character} vector specifiying \samp{col.x} levels. Only relevant if
+ \samp{character} vector specifying \samp{col.x} levels. Only relevant if
  \samp{xaxis=TRUE}. Then, the values given here will be displayed at the
  x-axis for each factor level of \samp{col.x}.
 }
   \item{xaxt}{
- A character which specifies whether ot not the x-axis should be plotted by
- the call to plot function. Interfers with the aforementioned \samp{xaxis}
+ A character which specifies whether or not the x-axis should be plotted by
+ the call to plot function. Interferes with the aforementioned \samp{xaxis}
  argument and the automatic \samp{xaxis} function by \samp{raw.means.plot}.
  Just there for completeness. Default \samp{"n"} (and should not be changed).
 }
@@ -171,9 +171,9 @@ raw.means.plot2(data, col.id, col.offset, col.x, col.value,
  is four this value will be taken. Ignored for \samp{plot = FALSE}.
 }
   \item{reset.mar}{
-\samp{logical} indicating if the margins (\samp{mar}) shall be resetted after
+\samp{logical} indicating if the margins (\samp{mar}) shall be reset after
  setting internally. Will be ignored if \samp{legend = FALSE}. Default is
- \samp{TRUE} and should not be changed (especially with \samp{plot = FLASE}).
+ \samp{TRUE} and should not be changed (especially with \samp{plot = FALSE}).
 }
   \item{l.pos}{
  \samp{numeric} vector of length 2 indicating the position of the legend. If
