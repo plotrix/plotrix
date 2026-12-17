@@ -67,7 +67,7 @@ Darshan Baral
  "09t0102 MW", "09t0201 EH", "09t0202 NH", "09t0202 NH"), grade = c("1", 
  "1", "1", "1", "2", "2", "2", "2", "3", "3", "3", "3", "4", "4", 
  "4", "4", "5"), freq = c(7, 8, 2, 3, 11, 4, 11, 3, 3, 8, 3, 8, 
- 3, 9, 3, 2, 5)), .Names = c("set", "grade", "freq"), row.names = c(NA, 
+ 3, 9, 3, 2, 5)), names = c("set", "grade", "freq"), row.names = c(NA, 
  17L), class = "data.frame")
  clustered.dotplots(xgroup = df$set, ygroup = df$grade, freq = df$freq)
 
