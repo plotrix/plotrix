@@ -2,7 +2,7 @@
 # axes).
 #
 # Written by T. Rolf Turner, University of New Brunswick (now
-# with the Starpath Project, Universtiy of Auckland).
+# with the Starpath Project, University of Auckland).
 #
 # Some bugs fixed 7/2/02, with the assistance of Herberto Ghezzo
 # of McGill University.

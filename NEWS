@@ -134,7 +134,7 @@ Changes in version 3.6-6
 
   - added fill arguments to draw.circle (thanks to David Winsemius)
   - color2D.matplot now adds trailing zeros to values (thanks to Yuan Zhou)
-  - a few ehancements to gantt.chart (thanks to Suman Khanal)
+  - a few enhancements to gantt.chart (thanks to Suman Khanal)
   - fixed the problem of asking for "l" type in polar.plot (thanks to Alex Pal)
   - improved version of violin_plot (thanks to Darshan Baral)
 
@@ -458,7 +458,7 @@ Changes in version 3.0-2
 
 Changes in version 3.0-1
 
-  - competely rewrote the barNest family of functions
+  - completely rewrote the barNest family of functions
   - removed labels for empty sets in intersectDiagram
 
 Changes in version 3.0

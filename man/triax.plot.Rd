@@ -57,7 +57,7 @@
  which is forced by \samp{par(pty="s")}.
  
  In case the user does want to plot values with different sums, the
- axis tick labels can be set to different ranges to accomodate this.
+ axis tick labels can be set to different ranges to accommodate this.
  \samp{triax.points} will still complain, but it will plot the values.
  
  If planning to add points with \samp{triax.points} call \samp{triax.plot}

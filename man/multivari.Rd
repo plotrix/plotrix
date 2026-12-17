@@ -73,7 +73,7 @@ should be used, and a legend should be drawn
 }
   \item{legend}{
 logical determining whether or not a legend should be drawn (default:
-FALSE); the function determines wether top right or bottom right yields
+FALSE); the function determines whether top right or bottom right yields
 a better position (it is not guaranteed that there is no overlab); if
 this does not work well, one can manually draw a legend in the outer
 margin
@@ -101,7 +101,7 @@ It works particularly well with balanced data, but can also be used for messy da
 factors can make a big difference in the display. If there is no natural
 order, it may be worthwhile to inspect several orders.
 
-For interactions with two factors only, it is often preferrable to use
+For interactions with two factors only, it is often preferable to use
 function \code{\link{interaction.plot}} or \code{\link{raw.means.plot}}.
 
 }

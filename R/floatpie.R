@@ -4,7 +4,7 @@ floating.pie<-function(xpos=0,ypos=0,x,edges=200,radius=1,col=NULL,
  startpos=0,shadow=FALSE,shadow.col=c("#ffffff","#cccccc"),
  explode=0,...) {
 
- # if no grahics device available, start one
+ # if no graphics device available, start one
  if(is.null(dev.list))
   plot(0,xlim=c(-1.5,1.5)*radius+xpos,ylim=c(-1.5,1.5)*radius+ypos,
    type="n",axes=FALSE,xlab="",ylab="")
@@ -24,7 +24,7 @@ floating.pie<-function(xpos=0,ypos=0,x,edges=200,radius=1,col=NULL,
   radius*(xylim[4]-xylim[3])/(xylim[2]-xylim[1])*plotdim[1]/plotdim[2]
  # get the bisecting angles in radians
  bc<-2*pi*(x[1:nx]+dx/2)+startpos
- # don't dislay a shadow if any sectors are exploded
+ # don't display a shadow if any sectors are exploded
  if(shadow && all(explode == 0)) {
   xc<-c(cos(seq(0,2*pi,length=edges))*radius+xpos)
   yc<-c(sin(seq(0,2*pi,length=edges))*yradius+ypos)

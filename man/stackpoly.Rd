@@ -32,7 +32,7 @@
  \item{stack}{Whether to stack the successive values on top of each other.}
  \item{axis2}{Whether to display the left ordinate on the plot.}
  \item{axis4}{Whether to display the right ordinate on the plot.}
- \item{padj}{Vertical justfication of the x axis labels, defaulting to "top".
+ \item{padj}{Vertical justification of the x axis labels, defaulting to "top".
   Can be a vector with an element for each label.}
  \item{...}{Additional arguments passed to \samp{plot}.}
 }

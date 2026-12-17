@@ -3,7 +3,7 @@ thigmophobe <- function (x, y = NULL, names = seq_along(z),
                    xlog = par("xlog"), ylog = par("ylog"), 
                    usr = par("usr"), pin = par("pin"), 
                    eps = .Machine$double.eps, pi = base::pi) {
-  # convert separete x and y coordinates to a two element list
+  # convert separate x and y coordinates to a two element list
   xy <- grDevices::xy.coords(x, y, recycle = TRUE)
   z <- with(xy, {
     x <- ((if(xlog) log(x) else x) - usr[1])/diff(usr[1:2])*pin[1]
@@ -14,7 +14,7 @@ thigmophobe <- function (x, y = NULL, names = seq_along(z),
   xydist <- outer(z, z, function(x, y) Mod(x - y))
   # remove "self" distances
   diag(xydist) <- Inf
-  # get the indicies of the smallest distances
+  # get the indices of the smallest distances
   nearby <- apply(xydist, 2, which.min)
   zdiff <- z - z[nearby]
   # get the offset away from the nearest point for each label

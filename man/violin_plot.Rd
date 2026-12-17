@@ -26,7 +26,7 @@
  \item{show_box}{Whether to display the box.}
  \item{box_width}{Multiplier for the width of internal boxes.}
  \item{box_col}{Fill color for the internal rectangle.}
- \item{show_outliers}{Whther to display outliers as points.}
+ \item{show_outliers}{Whether to display outliers as points.}
  \item{outlier_pch}{Symbol for displaying outliers.}
  \item{range}{Passed to \samp{boxplot}.}
  \item{xlim,ylim}{Explicitly set the plot limits.}
