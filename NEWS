@@ -1,4 +1,4 @@
-Changes in version 3.8-16
+Changes in version 3.8-16 (2026-12-17)
 
   - Fixed `brkdn.plot()` crashing when called with a two-term formula
   such as `var ~ groups` (no `obs` term). The formula handler now leaves
