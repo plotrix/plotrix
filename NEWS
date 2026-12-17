@@ -1,4 +1,4 @@
-Changes in version 3.8-15 (unreleased)
+Changes in version 3.8-16 (2026-12-17)
 
   - Fixed `brkdn.plot()` crashing when called with a two-term formula
   such as `var ~ groups` (no `obs` term). The formula handler now leaves
@@ -10,6 +10,10 @@ Changes in version 3.8-15 (unreleased)
   `"topright"`) into the coordinate branch because of a misplaced
   parenthesis in `length(legend.pos > 1)`. The check is now
   `length(legend.pos) > 1`.
+  
+  - Fixed several spelling errors (PR#22).
+  
+  - Fixed deprecated use of `.Names` in `structure()`.
 
 Changes in version 3.8.14 (2026-02-13)
 

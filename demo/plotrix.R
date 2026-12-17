@@ -205,7 +205,7 @@ if(answer=="1") {
    party = c("EPP", "S and D", "ECR", "ALDE", "GUE-NGL",
    "Non-Inscrits", "Greens-EFA", "EFDD"),
    members = c(220L, 191L, 70L, 68L, 52L, 52L, 50L, 48L)),
-  .Names = c("colour", "party", "members"), row.names = c(NA,
+   names = c("colour", "party", "members"), row.names = c(NA,
   -8L), class = "data.frame")
   strasbourg = seats(751, 16)
   eugov = election(strasbourg, eu, party~members, colours=eu$colour)
