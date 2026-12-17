@@ -97,7 +97,7 @@ multivari(var, fac1, fac2, fac3 = NULL, fac4 = NULL, data, sort = FALSE,
 - legend:
 
   logical determining whether or not a legend should be drawn (default:
-  FALSE); the function determines wether top right or bottom right
+  FALSE); the function determines whether top right or bottom right
   yields a better position (it is not guaranteed that there is no
   overlab); if this does not work well, one can manually draw a legend
   in the outer margin
@@ -133,7 +133,7 @@ earlier in the hierarchy are displayed. Therefore, the order of the
 factors can make a big difference in the display. If there is no natural
 order, it may be worthwhile to inspect several orders.
 
-For interactions with two factors only, it is often preferrable to use
+For interactions with two factors only, it is often preferable to use
 function
 [`interaction.plot`](https://rdrr.io/r/stats/interaction.plot.html) or
 [`raw.means.plot`](raw.means.plot.md).

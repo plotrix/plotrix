@@ -120,7 +120,7 @@ will only display properly in a square plot, which is forced by
 `par(pty="s")`.
 
 In case the user does want to plot values with different sums, the axis
-tick labels can be set to different ranges to accomodate this.
+tick labels can be set to different ranges to accommodate this.
 `triax.points` will still complain, but it will plot the values.
 
 If planning to add points with `triax.points` call `triax.plot` with

@@ -1,7 +1,7 @@
 # Compute a matrix of counts from a list of x,y positions
 
 Compute a matrix in which the counts in each cell represent the number
-of occurrences of that cell's coordinates in a list of x,y cooordinate
+of occurrences of that cell's coordinates in a list of x,y coordinate
 values, optionally computing a second matrix of the average of the
 values attached to the coordinate observations.
 

@@ -24,8 +24,8 @@ ehplot(data, groups, intervals=50, offset=0.1, log=FALSE,
 
 - intervals:
 
-  The data is splitted into a certain number of intervals. If data
-  points are in the same interval they are drawn side-by-side.
+  The data is split into a certain number of intervals. If data points
+  are in the same interval they are drawn side-by-side.
 
 - offset:
 

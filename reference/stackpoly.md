@@ -82,7 +82,7 @@ stackpoly(x,y=NULL,main="",xlab="",ylab="",xat=NA,xaxlab=NA,
 
 - padj:
 
-  Vertical justfication of the x axis labels, defaulting to "top". Can
+  Vertical justification of the x axis labels, defaulting to "top". Can
   be a vector with an element for each label.
 
 - ...:

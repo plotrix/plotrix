@@ -32,24 +32,24 @@ raw.means.plot2(data, col.id, col.offset, col.x, col.value,
 
 - col.id:
 
-  a `character` scalar, specifiying the name of the column specifying
-  the id column. (only for `raw.means.plot2`)
+  a `character` scalar, specifying the name of the column specifying the
+  id column. (only for `raw.means.plot2`)
 
 - col.offset:
 
-  a `character` or `numeric` (only `raw.means.plot`) scalar, specifiying
+  a `character` or `numeric` (only `raw.means.plot`) scalar, specifying
   either name or number of the column coding the different lines (the
   offset or first factor).
 
 - col.x:
 
-  a `character` or `numeric` (only `raw.means.plot`) scalar, specifiying
+  a `character` or `numeric` (only `raw.means.plot`) scalar, specifying
   either name or number of the column coding the x-axis factor. Default
   is 3.
 
 - col.value:
 
-  a `character` or `numeric` (only `raw.means.plot`) scalar, specifiying
+  a `character` or `numeric` (only `raw.means.plot`) scalar, specifying
   either name or number of the data column. Default is 4.
 
 - na.rm:
@@ -172,14 +172,14 @@ raw.means.plot2(data, col.id, col.offset, col.x, col.value,
 
 - x.labels:
 
-  `character` vector specifiying `col.x` levels. Only relevant if
+  `character` vector specifying `col.x` levels. Only relevant if
   `xaxis=TRUE`. Then, the values given here will be displayed at the
   x-axis for each factor level of `col.x`.
 
 - xaxt:
 
-  A character which specifies whether ot not the x-axis should be
-  plotted by the call to plot function. Interfers with the
+  A character which specifies whether or not the x-axis should be
+  plotted by the call to plot function. Interferes with the
   aforementioned `xaxis` argument and the automatic `xaxis` function by
   `raw.means.plot`. Just there for completeness. Default `"n"` (and
   should not be changed).
@@ -208,9 +208,9 @@ raw.means.plot2(data, col.id, col.offset, col.x, col.value,
 
 - reset.mar:
 
-  `logical` indicating if the margins (`mar`) shall be resetted after
+  `logical` indicating if the margins (`mar`) shall be reset after
   setting internally. Will be ignored if `legend = FALSE`. Default is
-  `TRUE` and should not be changed (especially with `plot = FLASE`).
+  `TRUE` and should not be changed (especially with `plot = FALSE`).
 
 - l.pos:
 

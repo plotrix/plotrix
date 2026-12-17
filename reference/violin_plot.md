@@ -63,7 +63,7 @@ violin_plot(X=rnorm(50),at,add=FALSE,na.rm=TRUE,bw,violin_width,
 
 - show_outliers:
 
-  Whther to display outliers as points.
+  Whether to display outliers as points.
 
 - outlier_pch:
 

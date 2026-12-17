@@ -12,7 +12,7 @@ color.legend(xl,yb,xr,yt,legend,rect.col,cex=1,align="lt",gradient="x",...)
 
 - xl,yb,xr,yt:
 
-  The lower left and upper right coordinates of the rectange of colors
+  The lower left and upper right coordinates of the rectangle of colors
   in user coordinates.
 
 - legend:
