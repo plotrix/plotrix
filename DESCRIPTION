@@ -1,5 +1,5 @@
 Package: plotrix
-Version: 3.8-15
+Version: 3.8-16
 Title: Various Plotting Functions
 Authors@R: c(
   person("Jim", "Lemon", role = "aut"),

@@ -41,10 +41,10 @@
  # Total number of elements - 1: 100
  }
  hapIntList<-structure(list(structure(c(27.586, 20.689, 31.035),
-  .Names = c("hap.Pd","hap.Pt","hap.Py")),
+  names = c("hap.Pd","hap.Pt","hap.Py")),
   structure(c(10.345, 10.345, 0),
-  .Names = c("hap.Pd-hap.Pt","hap.Pd-hap.Py","hap.Pt-hap.Py")),
-  structure(0, .Names = "hap.Pd-hap.Pt-hap.Py"),100),
+    names = c("hap.Pd-hap.Pt","hap.Pd-hap.Py","hap.Pt-hap.Py")),
+  structure(0, names = "hap.Pd-hap.Pt-hap.Py"),100),
   class = "intersectList")
  intersectDiagram(hapIntList)
 }
